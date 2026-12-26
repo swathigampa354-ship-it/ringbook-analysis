@@ -1,0 +1,8 @@
+# Large binary artifacts
+*.apk
+*.zip
+*.tar.gz
+
+# REA evidence logs
+*.stderr.txt
+*.err
